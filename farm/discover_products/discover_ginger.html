@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <title>Discover Products to Buy!</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f6f6f6;
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+      background: #fff;
+    }
+
+    .left {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .left img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover; 
+      border-radius: 8px;
+    }
+
+    .thumbnails {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .thumbnails img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .right {
+      flex: 2;
+      padding: 10px 30px;
+    }
+
+    .product-title {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .price {
+      color: #4CAF50;
+      font-size: 22px;
+      margin: 10px 0;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #999;
+      margin-left: 10px;
+    }
+
+    .ratings {
+      color: gold;
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .shipping,
+    .type {
+      margin: 15px 0;
+    }
+
+    .btns {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .btns button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .add {
+      background-color: #8BC34A;
+      color: white;
+    }
+
+    .buy {
+      background-color: #5D8736;
+      color: white;
+    }
+
+    .quantity {
+      margin: 15px 0;
+    }
+
+    .quantity input {
+      width: 50px;
+      padding: 5px;
+    }
+
+    .product-description h3,
+    .product-specs h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .product-description p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .product-specs ul {
+      padding-left: 20px;
+      color: #444;
+    }
+
+    .product-specs li {
+      margin-bottom: 6px;
+    }
+
+    .discover-products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .product-item {
+      text-align: center;
+      text-decoration: none;
+      color: #333;
+      border: 1px solid #d9e5db;
+      border-radius: 10px;
+      padding: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      background-color: #fff;
+    }
+
+    .product-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      color: #2F5D35;
+    }
+
+    .product-item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .product-item p {
+      margin: 5px 0;
+      color: #444;
+      font-size: 16px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="left">
+      <img id="main-img" src="../product_pics/ginger.jpg" alt="Product" />
+      <div class="thumbnails">
+        <img src="../discover_products/ginger_pic2.jpg" onclick="changeImage(this.src)" />
+        <img src="../discover_products/ginger_pic3.jpg" onclick="changeImage(this.src)" />
+        <img src="../discover_products/ginger_pic4.jpg" onclick="changeImage(this.src)" />
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="product-title">[BUY 1 PACK TAKE 1 PACK] Pack of Gingers</div>
+      <div class="ratings">★★★★☆ (3.8k ratings)</div>
+      <div class="price">₱38 - ₱74 <span class="old-price">₱88 - ₱178</span></div>
+
+      <div class="shipping">
+        <strong>Shipping to:</strong> Metro Manila <br />
+        <strong>Shipping Fee:</strong> ₱0 - ₱36
+      </div>
+
+      <div class="type">
+        <label for="type">Type:</label>
+        <select id="type">
+          <option>1pcs</option>
+          <option>2pcs - Buy 1 Pack Take 1 Pack</option>
+        </select>
+      </div>
+
+      <div class="quantity">
+        <label for="qty">Quantity:</label>
+        <input type="number" id="qty" value="1" min="1" />
+      </div>
+
+      <div class="btns">
+        <a href="../html_files/shopping_cart.html"><button class="add">Add to Cart</button></a>
+        <a href="../html_files/buy_now.html"><button class="buy">Buy Now</button></a>
+      </div>
+
+      <div class="product-description" style="margin-top: 30px;">
+        <h3>Description</h3>
+        <p>
+          Experience the freshness of natural ginger—carefully packed for your everyday health needs. 
+          Ideal for tea, cooking, and home remedies, this pack offers you both quality and quantity with our Buy 1 Take 1 promo.
+        </p>
+      </div>
+
+      <div class="product-specs" style="margin-top: 20px;">
+        <h3>Specifications</h3>
+        <ul>
+          <li><strong>Product Type:</strong> Fresh Ginger (Zingiber officinale)</li>
+          <li><strong>Weight:</strong> Approximately 500g per pack</li>
+          <li><strong>Shelf Life:</strong> 7–10 days unrefrigerated</li>
+          <li><strong>Origin:</strong> Locally grown in the Philippines</li>
+          <li><strong>Packaging:</strong> Eco-friendly, sealed plastic bag</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="text-align: center; margin-top: 40px;">Discover and Buy More Products</h3>
+  <div class="discover-products-grid">
+    <a href="buy-now.html?product=carrot" class="product-item">
+      <img src="../product_pics/carrot.jpg" alt="Carrots">
+      <p>Carrots</p>
+      <p>₱100.00</p>
+    </a>
+    <a href="buy-now.html?product=spinach" class="product-item">
+      <img src="../product_pics/spinach.jpg" alt="Spinach">
+      <p>Spinach</p>
+      <p>₱100.00</p>
+    </a>
+    <a href="buy-now.html?product=avocado" class="product-item">
+      <img src="../product_pics/avocado.jpg" alt="Avocados">
+      <p>Avocados</p>
+      <p>₱100.00</p>
+    </a>
+    <a href="buy-now.html?product=durian" class="product-item">
+      <img src="../product_pics/durian.jpg" alt="Durian">
+      <p>Durian</p>
+      <p>₱100.00</p>
+    </a>
+    <a href="buy-now.html?product=coconut-sugar" class="product-item">
+      <img src="../product_pics/coconutsugar.jpg" alt="Coconut Sugar">
+      <p>Coconut Sugar</p>
+      <p>₱100.00</p>
+    </a>
+  </div>
+
+
+  <script>
+    function changeImage(src) {
+      document.getElementById('main-img').src = src;
+    }
+  </script>
+</body>
+</html>

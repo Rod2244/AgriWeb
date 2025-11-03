@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shipping - Shopee Style</title>
+  <link rel="stylesheet" href="ANPShipping.css" />
+</head>
+<body>
+
+   <header class="header">
+     <div class="logo">AgriByte <span>Seller Registration</span></div>
+  </header>
+
+  <div class="container">
+    
+    <aside class="sidebar">
+      <h3>Filling Suggestion</h3>
+      <ul>
+        <li>Add at least 3 images</li>
+        <li>Add video</li>
+        <li>Add characters for name to 25~100</li>
+        <li>Add at least 100 characters or 1 image for description</li>
+        <li>Add brand info</li>
+        <li>Add size chart</li>
+        <li>Adopt the color or size variation</li>
+      </ul>
+    </aside>
+
+    
+    <main class="main">
+      <div class="tabs">
+        <button>Basic information</button>
+        <button>Specification</button>
+        <button>Sales Information</button>
+        <button class="active">Shipping</button>
+      </div>
+
+      <form class="shipping-form">
+        <h2>Shipping</h2>
+
+        <div class="form-group">
+          <label for="weight">* Weight</label>
+          <div class="input-group">
+            <input type="text" id="weight" placeholder="Input" />
+            <span>kg</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>* Parcel Size</label>
+          <div class="input-group multi">
+            <input type="text" placeholder="W (Integer)" />
+            <span>cm ×</span>
+            <input type="text" placeholder="L" />
+            <span>cm ×</span>
+            <input type="text" placeholder="H (Integer)" />
+            <span>cm</span>
+          </div>
+        </div>
+
+        <div class="form-group shipping-fee">
+          <label>Shipping Fee</label>
+          <div class="shipping-option">
+            <button type="button">▶ Standard Local</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+          <small>
+            Shipping settings will be applicable for this product only. Shipping fees displayed are base rates and subject to change depending on buyer and seller location...
+          </small>
+        </div>
+
+        <div class="form-group pre-order">
+          <label>Pre-Order</label>
+          <div class="radio-group">
+            <label><input type="radio" name="preorder" checked /> No</label>
+            <label><input type="radio" name="preorder" /> Yes</label>
+          </div>
+          <small>I will ship out within 1 business day. (excluding public holidays and courier service non-working days)</small>
+        </div>
+
+        <div class="actions">
+          <button type="button">Cancel</button>
+          <button type="button">Save and Delist</button>
+          <button type="submit" class="publish">Save and Publish</button>
+        </div>
+      </form>
+    </main>
+
+    <!-- Preview -->
+    <aside class="preview">
+      <h3>Preview</h3>
+      <div class="preview-box">
+        <p>0 Variations Available</p>
+        <p>--,--</p>
+        <p>FARMERS <button>Visit</button></p>
+        <button class="buy">Buy Now</button>
+        <small>This is for reference only, not the final result on the buyer end.</small>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>

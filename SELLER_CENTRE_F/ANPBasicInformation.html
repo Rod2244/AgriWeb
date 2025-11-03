@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Product</title>
+  <link rel="stylesheet" href="ANPBasicInformation.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">AgriByte <span>Seller Registration</span></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Filling Suggestion</h3>
+      <ul>
+        <li>Add at least 3 images</li>
+        <li>Add video</li>
+        <li>Add characters for name to 25~100</li>
+        <li>Add at least 100 characters or 1 image for description</li>
+        <li>Add brand info</li>
+        <li>Add size chart</li>
+        <li>Adopt the color or size variation</li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <nav class="tabs">
+        <button class="active">Basic information</button>
+        <button>Specification</button>
+        <button>Sales Information</button>
+        <button>Shipping</button>
+      </nav>
+
+      <section class="form-section">
+        <h2>Specification</h2>
+        <form>
+          <div class="form-grid">
+            <label>Category
+              <select><option>Please select</option></select>
+            </label>
+            <label>Farming Methods
+              <select><option>Please select</option></select>
+            </label>
+            <label>Seasonal Availability
+              <select><option>Please select</option></select>
+            </label>
+            <label>Country of Origin
+              <select><option>Please select</option></select>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button">Cancel</button>
+            <button type="button">Save and Delist</button>
+            <button type="submit" class="publish">Save and Publish</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <aside class="preview">
+      <h3>Preview</h3>
+      <div class="preview-box">
+        <div class="image-placeholder"></div>
+        <div class="spec-list">
+          <p><strong>Specification</strong></p>
+          <p>Category: —</p>
+          <p>Farming Method: —</p>
+          <p>Seasonal Availability: —</p>
+        </div>
+        <button class="ok-button">OK</button>
+        <br> </br>
+        <small>This is for reference only, not the final result on the buyer end.</small>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

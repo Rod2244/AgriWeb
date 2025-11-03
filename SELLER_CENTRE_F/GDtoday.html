@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mass Shipment</title>
+  <link rel="stylesheet" href="MassShipGENERATEDOCUMENT.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1>AgriByte</h1>
+      <span><h1>Seller Centre</h1></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li><a href="MyOrdersALL.html">My Orders</a></li>
+        <li class="active">Mass Ship</li>
+        <li><a href="HandoverPICKUPup.html">Handover Centre</a></li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+        <li><a href="MyProducts.html">My Products</a></li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+        <li><a href="MyIncome.html">My Income</a></li>
+        <li><a href="MyBalance.html">My Balance</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-content">
+      <div class="tabs">
+        <button><a href="MassShipORDERTOSHIP.html">Orders To Ship</a></button>
+        <button class="active">Generate Documents</button>
+      </div>
+
+      <br>
+      <section class="filters">
+        <div class="filter-row">
+          <label>Order Status</label>
+          <button class="all">All</button>
+        </div>
+
+        <div class="filter-row">
+          <label>Shipping Priority</label>
+          <button><a href="MassShipGENERATEDOCUMENT.html">All</a></button>
+          <button><a href="GDoverdue.html">Overdue (0)</a></button>
+          <button class="all">Ship By Today (0)</button>
+        </div>
+
+        <div class="filter-row">
+          <label>Shipping Channel</label>
+          <button class="all">J&T Express (0)</button>
+        </div>
+
+        <div class="search-filters filter-row">
+          <select>
+            <option>Print Status</option>
+          </select>
+          <select>
+            <option>SKU/Variation Count</option>
+          </select>
+          <input type="date" />
+          <input type="text" placeholder="Product" />
+          <button class="apply-btn">Apply</button>
+          <button class="reset-btn">Reset</button>
+        </div>
+      </section>
+
+      <div class="orders">
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Products</th>
+              <th>Order ID</th>
+              <th>Buyer</th>
+              <th>Channel</th>
+              <th>Confirmed Time</th>
+              <th>Order Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Organic Mango </strong></td>
+              <td>101123</td>
+              <td>Anna Mae</td>
+              <td>J&T Express</td>
+              <td>2025-05-13</td>
+              <td>Processed</td>
+              <td>
+                <button class="btn ship-btn"><a href="Receipt.html">Print</a></button>
+                <button class="btn cancel-btn">Cancel</button>
+              </td>
+            </tr>
+            <tr class="no-orders">
+              <td colspan="7"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

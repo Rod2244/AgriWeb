@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Information - Shopee Style</title>
+  <link rel="stylesheet" href="ANPSalesInformation.css">
+</head>
+<body>
+  <header class="header">
+     <div class="logo">AgriByte <span>Seller Registration</span></div>
+  </header>
+  <div class="container">
+   
+    <aside class="sidebar">
+      <h3>Filling Suggestion</h3>
+      <ul>
+        <li>Add at least 3 images</li>
+        <li>Add video</li>
+        <li>Add characters for name to 25~100</li>
+        <li>Add at least 100 characters or 1 image for description</li>
+        <li>Add brand info</li>
+        <li>Add size chart</li>
+        <li>Adopt the color or size variation</li>
+      </ul>
+    </aside>
+
+    
+    <main class="main">
+      <div class="tabs">
+        <button>Basic information</button>
+        <button>Specification</button>
+        <button class="active">Sales Information</button>
+        <button>Shipping</button>
+      </div>
+
+      <form class="sales-form">
+        <h2>Sales Information</h2>
+
+        <div class="form-group">
+          <label>Variations</label>
+          <button type="button" class="variation-btn">+ Enable Variations</button>
+        </div>
+
+        <div class="form-group">
+          <label for="price">Price</label>
+          <input type="text" id="price" placeholder="Input">
+        </div>
+
+        <div class="form-group">
+          <label for="stock">Stock</label>
+          <input type="number" id="stock" value="0">
+        </div>
+
+        <div class="form-group">
+          <label>Size Chart</label>
+          <div class="radio-group">
+            <label><input type="radio" name="chart" checked> Template</label>
+            <label><input type="radio" name="chart"> Image</label>
+          </div>
+          <select>
+            <option>Use the size chart, will increase the search exposure of your product</option>
+          </select>
+          <button type="button" class="small-btn">Add New Size Chart</button>
+        </div>
+
+        <div class="form-group">
+          <label>Wholesale</label>
+          <button type="button" class="variation-btn">+ Add Price Tier</button>
+        </div>
+
+        <div class="actions">
+          <button type="button">Cancel</button>
+          <button type="button">Save and Delist</button>
+          <button type="submit" class="publish">Save and Publish</button>
+        </div>
+      </form>
+    </main>
+
+    
+    <aside class="preview">
+      <h3>Preview</h3>
+      <div class="preview-box">
+        <p>0 Variations Available</p>
+        <p>--,--</p>
+        <p>Farmers <button>Visit</button></p>
+        <button class="buy">Buy Now</button>
+        <small>This is for reference only, not the final result on the buyer end.</small>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>

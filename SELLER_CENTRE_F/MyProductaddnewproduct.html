@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Product - AgriByte</title>
+  <link rel="stylesheet" href="MyProductaddnewproduct.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1>AgriByte</h1>
+      <span><h1>Seller Centre</h1></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Filling Suggestion</h3>
+      <ul>
+        <li>Add at least 3 images</li>
+        <li>Add video</li>
+        <li>Add 25~100 characters for product name</li>
+        <li>100+ characters or 1 image for description</li>
+        <li>Add brand info</li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <div class="tabs">
+        <button class="active">Product Information</button>
+      </div>
+<br>
+      <form class="product-form">
+        <div class="form-group">
+          <label for="name">Product Name</label>
+          <input type="text" id="name" maxlength="100" placeholder="Brand Name + Product Type + Key Features">
+        </div>
+
+        <div class="form-group">
+          <label for="category">Country of Origin</label>
+          <input type="text" id="category" placeholder="Please select">
+        </div>
+
+        <div class="form-group">
+          <label for="description">Product Description</label>
+          <textarea id="description" maxlength="3000" placeholder="Please enter product description or add Images"></textarea>
+          <div class="upload-info">Add Images (0/12)</div>
+        </div>
+
+        <div class="form-section">
+          <h2>Specification</h2>
+          <p>Complete: 0 / 14</p>
+
+          <div class="form-group">
+            <label for="seasonal">Seasonal Availability</label>
+            <input type="text" id="seasonal" placeholder="Please select">
+          </div>
+
+          <div class="form-group">
+            <label>Farming Method</label>
+            <select>
+              <option>Please select</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <h2>Variation</h2>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Price <span class="required">*</span></label>
+          <input type="number" class="form-input" placeholder="₱0.00" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Stock <span class="required">*</span></label>
+          <input type="number" class="form-input" value="0" required>
+        </div>
+
+        <div class="buttons">
+          <button type="button" class="cancel">Cancel</button>
+          <button type="submit" class="save">Save and Publish</button>
+        </div>
+      </form>
+    </main>
+
+    <aside class="preview">
+      <h3>Preview</h3>
+      <div class="preview-box">
+        <p>Product Detail</p>
+        <div class="placeholder"></div>
+        <p class="note">This is for reference only, not the final result on the buyer end.</p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

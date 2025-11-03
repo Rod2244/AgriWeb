@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopee Seller Center - My Orders</title>
+  <link rel="stylesheet" href="MyOrdersTOSHIPprocessed.css"/>
+</head>
+<body>
+   <header class="header">
+    <div class="logo"><h1>AgriByte</h1> <span><h1> Center</h1></span></div>
+  </header>
+
+   <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li  class="active" >My Orders</li>
+        <li><a href="MassShipORDERTOSHIP.html">Mass Ship</a></li>
+        <li><a href="HandoverPICKUPup.html">Handover Centre</a></li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+         <li><a href="MyProducts.html">My Products</a></li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+       <li><a href="MyIncome.html">My Income</a></li>
+        <li><a href="MyBalance.html">My Balance</a></li>
+      </ul>
+    </aside>
+
+
+  <div class="main">
+    <header>
+      <div class="tabs">
+        <button>All</button>
+        <button>Unpaid</button>
+        <button class="active">To Ship</button>
+        <button >Shipping</button>
+        <button>Completed</button>
+        <button>Return/Refund/Cancel</button>
+      </div>
+    </header>
+
+    <section class="filters">
+      <div class="filter-row">
+        <label>Order Status:</label>
+        <button>All</button>
+        <button>To Process</button>
+        <button class="processed">Processed</button>
+      </div>
+      <div class="filter-row">
+        <input type="text" placeholder="Input order ID">
+        <select>
+          <option>All Channels</option>
+        </select>
+        <select>
+          <option>All Orders</option>
+        </select>
+        <button>Apply</button>
+        <button>Reset</button>
+      </div>
+    </section>
+
+    <section class="orders">
+      <div class="order-header">
+        <p>0 Parcels</p>
+        <button class="handover-btn">Handover Centre</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Product(s)</th>
+            <th>Total Price</th>
+            <th>Status</th>
+            <th>Countdown</th>
+            <th>Shipping Channel</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+          
+          <tr class="empty">
+            <td colspan="6">
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>

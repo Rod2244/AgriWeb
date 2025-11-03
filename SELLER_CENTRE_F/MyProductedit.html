@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Product - AgriByte</title>
+  <link rel="stylesheet" href="MyProductedit.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">AgriByte <span>Seller Centre</span></div>
+  </header>
+
+
+
+    <main class="main-content">
+      <div class="tabs">
+        <button class="active">Product Edit</button>
+      </div>
+
+      <form class="product-form">
+        <div class="form-group">
+          <label for="name">Product Name</label>
+          <input type="text" id="name" maxlength="100" placeholder="Brand Name + Product Type + Key Features">
+        </div>
+
+        <div class="form-group">
+          <label for="category">Country of Origin</label>
+          <input type="text" id="category" placeholder="Please select">
+        </div>
+
+        <div class="form-group">
+          <label for="description">Product Description</label>
+          <textarea id="description" maxlength="3000" placeholder="Please enter product description or add Images"></textarea>
+          <div class="upload-info">Add Images (0/12)</div>
+        </div>
+
+        <!-- Specification Section -->
+        <div class="form-section">
+          <h2>Specification</h2>
+          <p>Complete: 0 / 14</p>
+
+          <div class="form-group">
+            <label for="Seasonal Availabilty">Seasonal Availability</label>
+          <input type="text" id="category" placeholder="Please select">
+        </div>
+
+        <div class="form-group">
+            <label>Farming Method</label>
+            <select>
+              <option>Please select</option>
+            </select>
+          </div>
+        </div>
+
+
+        
+<!-- Price -->
+<div class="form-group">
+  <label class="form-label">Price <span class="required">*</span></label>
+  <input type="number" class="form-input" placeholder="₱0.00" required>
+</div>
+
+  </div>
+</body>
+</html>

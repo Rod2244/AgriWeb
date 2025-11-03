@@ -1,0 +1,159 @@
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f6f6f6;
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+      background: #fff;
+    }
+
+    .left {
+      flex: 1;
+      padding: 10px;
+    }
+
+    .left img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover; 
+      border-radius: 8px;
+    }
+
+    .thumbnails {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .thumbnails img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .right {
+      flex: 2;
+      padding: 10px 30px;
+    }
+
+    .product-title {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .price {
+      color: #4CAF50;
+      font-size: 22px;
+      margin: 10px 0;
+    }
+
+    .old-price {
+      
+      color: #999;
+      margin-left: 15px;
+    }
+
+    .ratings {
+      color: gold;
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .shipping,
+    .type {
+      margin: 15px 0;
+    }
+
+    .btns {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .btns button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .add {
+      background-color: #8BC34A;
+      color: white;
+    }
+
+    .buy {
+      background-color: #5D8736;
+      color: white;
+    }
+
+    .quantity {
+      margin: 15px 0;
+    }
+
+    .quantity input {
+      width: 50px;
+      padding: 5px;
+    }
+
+    .product-description h3,
+    .product-specs h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .product-description p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .product-specs ul {
+      padding-left: 20px;
+      color: #444;
+    }
+
+    .product-specs li {
+      margin-bottom: 6px;
+    }
+
+    .discover-products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .product-item {
+      text-align: center;
+      text-decoration: none;
+      color: #333;
+      border: 1px solid #d9e5db;
+      border-radius: 10px;
+      padding: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      background-color: #fff;
+    }
+
+    .product-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      color: #2F5D35;
+    }
+

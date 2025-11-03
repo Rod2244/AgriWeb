@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders - Shopee Seller Centre</title>
+  <link rel="stylesheet" href="TOShip.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1>AgriByte</h1><span><h1>Seller Center</h1></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li class="active">My Orders</li>
+        <li><a href="MassShipORDERTOSHIP.html">Mass Ship</a></li>
+        <li><a href="HandoverPICKUPup.html">Handover Centre</a></li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+        <li><a href="MyProducts.html">My Products</a></li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+        <li><a href="MyIncome.html">My Income</a></li>
+        <li><a href="MyBalance.html">My Balance</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <div class="tabs">
+        <button><a href="MyOrdersALL.html">All</a></button>
+        <button><a href="MyOrdersUNPAID.html">Unpaid</a></button>
+        <button class="tabs active">To Ship</button>
+        <button><a href="MyOrdersSHIPPING.html">Shipping</a></button>
+        <button><a href="MyOrdersCOMPLETED.html">Completed</a></button>
+        <button><a href="RRC.html">Return/Refund/Cancel</a></button>
+      </div>
+
+      <br>
+
+      <div class="filters">
+        <div class="filter-row">
+          <button class="all">To Processed</button>
+          <span>Processed</span>
+        </div>
+
+        <br>
+
+        <div class="shipping-priority">
+          <button >All</button>
+          <span class="all">Overdue (0)</span>
+          <span><a href="TOSHIPtoday.html">Ship By Today (0)</a></span>
+          <span><a href="TOSHIPtomorrow.html">Ship By Tomorrow (0)</a></span> 
+        </div>
+
+        <div class="search-controls">
+          <input type="text" placeholder="Order ID" />
+          <select>
+            <option>All Channels</option>
+          </select>
+          <button class="apply">Apply</button>
+          <button class="reset">Reset</button>
+        </div>
+      </div>
+
+      
+<table class="order-table">
+        <thead>
+          <tr>
+            <th>Product(s)</th>
+            <th>Total Price</th>
+            <th>Status</th>
+            <th>Countdown</th>
+            <th>Shipping Channel</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+          <tr class="empty">
+            <td colspan="6"></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>

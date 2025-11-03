@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('images/FARM.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #346d3a;
+    margin-bottom: 270%;
+}
+
+.logo span {
+    color: #fcfcfc;
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    
+}
+
+
+.left-section {
+    width: 40%;
+   
+}
+
+.left-section h1 {
+    color: #346d3a;
+}
+
+.left-section p {
+    margin: 10px 0 30px;
+    color: #ffffff;
+}
+
+.left-section img {
+    max-width: 100%;
+}
+
+.right-section {
+    width: 50%;
+    height: 40%;
+}
+
+.login-box {
+    border: 1px solid #eee;
+    padding: 80px;
+    height: 60%;
+    margin-top: 15%;
+    background-color: white;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.login-btn {
+    background-color: #11a130;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    width: 30%;
+    padding: 10px;
+    margin-left: 35%;
+}
+
+
+.extras {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.extras a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+.social-login {
+    gap: 10px;
+    justify-content: center;
+    margin-left: 15%;
+}
+
+.fb-btn {
+    background-color: #3b5998;
+    color: white;
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    width: 45%;
+    
+}
+
+
+.google-btn {
+    background-color: #db4437;
+    color: white;
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    width: 45%;
+    
+}
+
+
+.new{
+   text-align: center;
+}
+
+

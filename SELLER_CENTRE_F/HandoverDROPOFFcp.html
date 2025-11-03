@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Handover Centre - Shopee</title>
+  <link rel="stylesheet" href="HandoverDROPOFFcp.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><h1>AgriByte</h1> <span><h1>Seller Centre</h1></span></div>
+  </header>
+  
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li><a href="MyOrdersALL.html">My Orders</a></li>
+        <li><a href="MassShipORDERTOSHIP.html">Mass Ship</a></li>
+        <li class="active">Handover Centre</li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+        <li><a href="MyProducts.html">My Products</a></li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+        <li><a href="MyIncome.html">My Income</a></li>
+        <li><a href="MyBalance.html">My Balance</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="tabs">
+        <button class="tab"><a href="HandoverPICKUPup.html">Pickup</a></button>
+        <button class="tab active">Drop-off</button>
+      </div>
+      <br>
+      <div class="sub-tab-group">
+        <button class="sub-tab"><a href="HandoverDROPOFFup.html">Waiting for Drop-off</a></button>
+        <button class="sub-tab active">Completed Drop-off</button>
+      </div>
+      <p class="note">Displaying drop-off completed in the last 3 days.</p>
+
+      <div class="table-container">
+        <table class="order-table">
+          <thead>
+            <tr>
+              <th>Drop-off Date</th>
+              <th>Courier</th>
+              <th>Drop-off Success</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="4">
+                <div class="no-orders-content">
+                  <div class="icon">📋</div>
+                  <p>No Orders Found</p>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

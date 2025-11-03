@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Balance | Seller Center</title>
+  <link rel="stylesheet" href="MyBalance.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><h1>AgriByte</h1> <span><h1>Seller Centre</h1></span></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li><a href="MyOrdersALL.html">My Orders</a></li>
+        <li><a href="MassShipORDERTOSHIP.html">Mass Ship</a></li>
+        <li><a href="HandoverPICKUPup.html">Handover Centre</a></li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+        <li><a href="MyProducts.html">My Products</a></li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+        <li><a href="MyIncome.html">My Income</a></li>
+        <li class="active">My Balance</li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="balance-overview">
+        <div class="balance-info">
+          <h3>Balance Overview</h3>
+          <div class="balance-details">
+            <div class="left">
+              <p>Seller Balance <span class="status auto">Automatic</span></p>
+              <h2>₱200.00</h2>
+              <button class="withdraw-btn">Withdraw</button>
+            </div>
+            <div class="right">
+              <p>My Bank Account</p>
+              <div class="bank-box">
+                <span class="bank-icon">🏦</span>
+                <div>
+                  <strong>DBS BANK / POSB BANK</strong><br/>
+                  <small>Default • ****4246</small>
+                </div>
+                <span class="checked">✔ Checked</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="transactions-section">
+        <div class="transactions-header">
+          <h3>Recent Transactions</h3>
+          <input type="date" /> to <input type="date" />
+          <button class="export-btn">Export</button>
+        </div>
+
+        <br/>
+
+        <div class="tabs">
+          <button class="active">All</button>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Type / Description</th>
+              <th>Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2021-07-01</td>
+              <td>
+                <div class="desc">
+                  <span>💰</span>
+                  <div>
+                    <strong>Income from Order 210305JHR7HSA49</strong><br/>
+                    eastern7 | Kungfu Pro
+                  </div>
+                </div>
+              </td>
+              <td class="amount green">+ 26.10</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>2021-07-01</td>
+              <td>
+                <div class="desc">
+                  <span>💰</span>
+                  <div>
+                    <strong>Income from Order 210701QWK5FCSA</strong><br/>
+                    deal_cart_sg_offical_cb3_1 | Cookies
+                  </div>
+                </div>
+              </td>
+              <td class="amount green">+ 4.67</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

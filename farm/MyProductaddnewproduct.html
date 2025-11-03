@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add New Product - AgriByte</title>
+  <link rel="stylesheet" href="MyProductaddnewproduct.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">AgriByte <span>Seller Centre</span></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Filling Suggestion</h3>
+      <ul>
+        <li>Add images</li>
+        <li>Add 25~100 characters for product name</li>
+        <li>100+ characters for description</li>
+        <li>Add brand info</li>
+      </ul> 
+    </aside>
+
+    <main class="main-content">
+      <div class="tabs">
+        <button class="active">Product Information</button>
+      </div>
+
+      <!-- Connect this form to add_product.php -->
+      <form class="product-form" method="POST" action="add_product.php" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="name">Product Name</label>
+          <input type="text" id="name" name="name" maxlength="100" placeholder="Brand Name + Product Type + Key Features" required>
+        </div>
+
+        <div class="form-group">
+          <label for="country">Address</label>
+          <input type="text" id="country" name="country" placeholder="Please select" required>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Product Description</label>
+          <textarea id="description" name="description" maxlength="3000" placeholder="Please enter product description or add Images" required></textarea>
+          <div class="upload-info">Add Images (0/12)</div>
+          <label>Product Image:</label><br>
+          <input type="file" name="image" accept="image/*"><br>
+        </div>
+
+        <div class="form-group">
+          <h2>Variation</h2>
+        </div>
+
+        <!-- Price -->
+        <div class="form-group">
+          <label class="form-label">Price <span class="required">*</span></label>
+          <input type="number" class="form-input" name="price" placeholder="₱0.00" required>
+        </div>
+
+        <!-- Stock -->
+        <div class="form-group">
+          <label class="form-label">Stock <span class="required">*</span></label>
+          <input type="number" class="form-input" name="stock" placeholder="0" required>
+        </div>
+
+        <div class="form-group">
+          <label for="product_type">Product Type</label>
+          <input type="text" id="product_type" name="product_type" placeholder="Ex. Variety type of products" required>
+        </div>
+
+        <div class="form-group">
+          <label for="weight">Weight</label>
+          <input type="text" id="weight" name="weight" placeholder="Ex. Approximately 500g per pack" required>
+        </div>
+
+        <div class="form-group">
+          <label for="packaging">Packaging</label>
+          <input type="text" id="packaging" name="packaging" placeholder="Ex. Eco-friendly, sealed plastic bag" required>
+        </div>
+
+        <div class="buttons">
+          <button type="button" class="cancel" onclick="window.location.href='MyProducts.php'">Cancel</button>
+          <button type="submit" class="save">Save and Publish</button>
+        </div>
+      </form>
+    </main>
+
+    
+  </div>
+</body>
+</html>

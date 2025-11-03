@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shopee Seller Center - My Products</title>
+  <link rel="stylesheet" href="MyProducts.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo"><h1>AgriByte</h1> <span><h1>Seller Centre</h1></span></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Order</h3>
+      <ul>
+        <li><a href="MyOrdersALL.html">My Orders</a></li>
+        <li><a href="MassShipORDERTOSHIP.html">Mass Ship</a></li>
+        <li><a href="HandoverPICKUPup.html">Handover Centre</a></li>
+        <li><a href="RRC.html">Return/Refund/Cancel</a></li>
+      </ul>
+
+      <h3>Product</h3>
+      <ul>
+        <li class="active">My Products</li>
+        <li><a href="MyProductaddnewproduct.html">Add New Product</a></li>
+      </ul>
+
+      <h3>Finance</h3>
+      <ul>
+        <li><a href="MyIncome.html">My Income</a></li>
+        <li><a href="MyBalance.html">My Balance</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <div class="tabs">
+        <button class="active">All</button>
+        <button><a href="MPUrestock.html">Unpublished (0)</a></button>
+      </div>
+<br>
+      <div class="tabs sub-tabs">
+        <button class="active">All</button>
+        <button><a href="MPrestock.html">Restock (0)</a></button>
+        <button><a href="MPreview.html">To Review Listing Detail (0)</a></button>
+      </div>
+
+      <div class="filters">
+        <input type="text" placeholder="Search Product Name, Parent SKU, SKU, Item ID">
+        <input type="text" placeholder="Search by Category">
+        <select>
+          <option>Product Label</option>
+        </select>
+        <button class="apply">Apply</button>
+        <button class="reset">Reset</button>
+      </div>
+
+      <div class="actions">
+        <button class="add-btn"><a href="MyProductaddnewproduct.html">+ Add a New Product</a></button>
+      </div>
+    <br>
+      <table class="order-table">
+        <thead>
+          <tr>
+            <th>Product(s)</th>
+            <th>Sales</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Content Quality</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Organic Mango </strong></td>
+            <td>₱300.00</td>
+            <td>₱150.00</td>
+            <td>15</td>
+            <td>Good</td>
+            <td>
+              <a href="MyProductedit.html"><button class="btn ship-btn">Edit</button></a>
+              <button class="btn cancel-btn">Cancel</button>
+            </td>
+          </tr>
+          <tr class="empty">
+            <td colspan="6"></td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>
